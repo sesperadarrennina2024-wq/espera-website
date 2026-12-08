@@ -592,7 +592,7 @@ section {
   margin-bottom: 14px;
 }
 .contact-list a {
-  color: var(--ink);
+  color: #2b1d14;
 }
 .icon {
   flex: none;
@@ -601,10 +601,10 @@ section {
   justify-content: center;
   width: 34px;
   height: 34px;
-  background-color: var(--sand);
-  border: 1.5px solid var(--caramel);
+  background-color: #f1e7dc;
+  border: 1.5px solid #b78760;
   border-radius: 50%;
-  color: var(--brown);
+  color: #8b6346;
   font-size: 0.9rem;
 }
 .social {
@@ -614,15 +614,15 @@ section {
 }
 .pill {
   padding: 7px 22px;
-  border: 1.5px solid var(--caramel);
+  border: 1.5px solid #b78760;
   border-radius: 40px;
   font-family: "Montserrat", Arial, sans-serif;
   font-weight: 600;
   font-size: 0.8rem;
 }
 .pill:hover {
-  background-color: var(--brown);
-  border-color: var(--brown);
+  background-color: #8b6346;
+  border-color: #8b6346;
   color: #ffffff;
 }
 .map {
@@ -636,13 +636,13 @@ section {
 .booking-form {
   background-color: #ffffff;
   padding: 28px 28px 32px;
-  border-top: 4px solid var(--brown);
+  border-top: 4px solid #8b6346;
   border-radius: 16px;
   box-shadow: 0 14px 36px rgba(117, 81, 57, 0.15);
 }
 .booking-form h3 {
   font-size: 1.4rem;
-  color: var(--dark-brown);
+  color: #755139;
   margin-bottom: 20px;
 }
 .booking-form label {
@@ -652,11 +652,11 @@ section {
   font-weight: 600;
   font-size: 0.72rem;
   letter-spacing: 0.04em;
-  color: var(--dark-brown);
+  color: #755139;
 }
 .optional {
   font-weight: 400;
-  color: var(--brown);
+  color: #8b6346;
 }
 .booking-form input,
 .booking-form select,
@@ -665,18 +665,18 @@ section {
   width: 100%;
   margin-top: 6px;
   padding: 11px 14px;
-  background-color: var(--cream);
-  border: 1px solid var(--tan);
+  background-color: #faf6f1;
+  border: 1px solid #eadfd3;
   border-radius: 10px;
   font-family: "Lato", Arial, sans-serif;
   font-size: 0.95rem;
-  color: var(--ink);
+  color: #2b1d14;
 }
 .booking-form input:focus,
 .booking-form select:focus,
 .booking-form textarea:focus {
-  outline: 2px solid var(--gold);
-  border-color: var(--gold);
+  outline: 2px solid #cd996d;
+  border-color: #cd996d;
 }
 .row {
   display: grid;
@@ -690,7 +690,7 @@ section {
 }
 .form-note {
   margin: 14px 0 0;
-  color: var(--brown);
+  color: #8b6346;
   font-weight: 700;
 }
 /* ---------- Footer ---------- */
