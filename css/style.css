@@ -528,6 +528,8 @@ section {
 }
 .reviews .eyebrow {
   color: #cd996d;
+  text-align: center;
+  margin-bottom: 8px;
 }
 .reviews h2 {
   color: #ffffff;
