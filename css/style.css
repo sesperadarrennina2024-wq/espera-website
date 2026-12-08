@@ -523,11 +523,11 @@ section {
 }
 /* ---------- Reviews ---------- */
 .reviews {
-  background-color: var(--dark-brown);
+  background-color: #755139;
   text-align: center;
 }
 .reviews .eyebrow {
-  color: var(--gold);
+  color: #cd996d;
 }
 .reviews h2 {
   color: #ffffff;
@@ -540,7 +540,7 @@ section {
   font-style: italic;
   font-size: 1.5rem;
   line-height: 1.6;
-  color: var(--cream);
+  color: #faf6f1;
 }
 .review-who {
   margin: 0 auto 40px;
@@ -548,7 +548,7 @@ section {
   font-size: 0.8rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: #cd996d;
 }
 .dots {
   display: flex;
@@ -569,7 +569,7 @@ section {
 }
 .dots button.active {
   width: 28px;
-  background-color: var(--gold);
+  background-color: #cd996d;
 }
 /* ---------- Book Now ---------- */
 .book-grid {
