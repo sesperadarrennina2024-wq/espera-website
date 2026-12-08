@@ -95,6 +95,50 @@
         </div>
       </section>
 
+      <!-- ========== PORTFOLIO ========== -->
+      <section class="portfolio" id="portfolio">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Portfolio</p>
+            <h2>A Look at Our Work</h2>
+            <p>Pick a category, then tap any photo to view it larger.</p>
+          </div>
+
+          <!-- Filter buttons (the code in js/main.js uses data-filter) -->
+          <div class="filter-bar" id="filter-bar">
+            <button class="active" data-filter="all">All</button>
+            <button data-filter="studio">Studio Portrait</button>
+            <button data-filter="maternity">Maternity Shoot</button>
+            <button data-filter="family">Family Session</button>
+            <button data-filter="debut">Debut Celebration</button>
+            <button data-filter="outdoor">Outdoor Portrait</button>
+            <button data-filter="christening">Christening</button>
+            <button data-filter="community">Community Event</button>
+            <button data-filter="toga">Toga Portraits</button>
+          </div>
+
+          <!-- The photos are added here by js/main.js -->
+          <div class="gallery" id="gallery"></div>
+        </div>
+      </section>
+
+      <!-- Big photo viewer -->
+      <div class="lightbox" id="lightbox">
+        <button class="lb-close" id="lb-close" aria-label="Close">
+          &times;
+        </button>
+        <button class="lb-nav" id="lb-prev" aria-label="Previous photo">
+          &#8249;
+        </button>
+        <figure>
+          <img id="lb-img" src="" alt="" />
+          <figcaption id="lb-caption"></figcaption>
+        </figure>
+        <button class="lb-nav" id="lb-next" aria-label="Next photo">
+          &#8250;
+        </button>
+      </div>
+
       <!-- Services & Packages Section -->
       <section class="packages" id="services">
         <div class="container">
