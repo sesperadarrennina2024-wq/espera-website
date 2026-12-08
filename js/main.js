@@ -197,3 +197,50 @@ dots.addEventListener("click", (e) => {
 
 showReview(0);
 startTimer();
+
+/* ---------------------------------------------------
+   3. BOOKING FORM
+   When the form is sent, we open the visitor's email app
+   with all the details already typed in.
+   --------------------------------------------------- */
+const form = document.getElementById("booking-form");
+const formNote = document.getElementById("form-note");
+
+form.addEventListener("submit", (e) => {
+  e.preventDefault(); // stop the page from reloading
+  const f = form.elements;
+
+  const message =
+    "Name: " +
+    f.name.value +
+    "\n" +
+    "Email: " +
+    f.email.value +
+    "\n" +
+    "Phone: " +
+    f.phone.value +
+    "\n" +
+    "Event type: " +
+    f.type.value +
+    "\n" +
+    "Event date: " +
+    f.date.value +
+    "\n" +
+    "Location: " +
+    f.location.value +
+    "\n\n" +
+    f.message.value;
+
+  const subject = "Booking Inquiry - " + f.type.value;
+
+  window.location.href =
+    "mailto:ivanmuring20@gmail.com" +
+    "?subject=" +
+    encodeURIComponent(subject) +
+    "&body=" +
+    encodeURIComponent(message);
+
+  formNote.textContent =
+    "Thank you! Your email app will open - just press Send.";
+  form.reset();
+});
