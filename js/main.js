@@ -139,3 +139,61 @@ document.addEventListener("keydown", (e) => {
 });
 
 showGallery("all"); // start with "All"
+
+/* ---------------------------------------------------
+   2. REVIEWS (changes by itself every 5 seconds)
+   --------------------------------------------------- */
+const reviews = [
+  {
+    text: "Thank you so much James Ivan C. Muring and @GlaMur Photography for these amazing photos of Mommy sol’s 90th birthday celebration. I know you have a lot of events lined up but thank you for accommodating our last-minute request. Thank you for this gift. The Lord bless you richly!",
+    who: "Birthday Client",
+  },
+  {
+    text: "4yrs ago today and highly recommended gihapun nis GlaMur Photography Book now guys!",
+    who: "Birthday Client",
+  },
+  {
+    text: "Thank you so much po GlaMur Photography sa gwapa nga pitik namong mag ina. Highly recommended po sa tanan.",
+    who: "Family Client",
+  },
+];
+
+const reviewText = document.getElementById("review-text");
+const reviewWho = document.getElementById("review-who");
+const dots = document.getElementById("dots");
+let reviewNumber = 0;
+let timer;
+
+// Make one dot button for each review
+dots.innerHTML = reviews
+  .map(
+    (r, i) =>
+      `<button data-index="${i}" aria-label="Show review ${i + 1}"></button>`,
+  )
+  .join("");
+
+function showReview(index) {
+  reviewNumber = (index + reviews.length) % reviews.length;
+  reviewText.textContent = `"${reviews[reviewNumber].text}"`;
+  reviewWho.textContent = "\u2014 " + reviews[reviewNumber].who;
+
+  // Highlight the dot of the review being shown
+  dots.querySelectorAll("button").forEach((dot, i) => {
+    dot.classList.toggle("active", i === reviewNumber);
+  });
+}
+
+function startTimer() {
+  clearInterval(timer);
+  timer = setInterval(() => showReview(reviewNumber + 1), 5000);
+}
+
+dots.addEventListener("click", (e) => {
+  const dot = e.target.closest("button");
+  if (!dot) return;
+  showReview(Number(dot.dataset.index));
+  startTimer(); // restart the 5 seconds
+});
+
+showReview(0);
+startTimer();
